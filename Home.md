@@ -12,6 +12,7 @@ On the boot the plugin will not display anything because it is not connected to 
 * **Note** : Corresponding text Note to the selected Page
 * **Project** : Opens a menu with project sensitive options
 * **Page** : Opens a menu with page sensitive options
+* **Project Display** : Says what is the currently active project file
 * **Index Number** : Select the page index
 * **Settings** : Open Settings
 
