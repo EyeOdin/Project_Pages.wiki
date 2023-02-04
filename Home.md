@@ -20,10 +20,10 @@ On the boot the plugin will not display anything because it is not connected to 
 # Settings Tabs
 Various options that affect Project Pages itself or the active document.
 
-* **[Pages](https://github.com/EyeOdin/project_pages/wiki/Tab-Display)** : Template options for Documents and Guides
-* **[Layers](https://github.com/EyeOdin/project_pages/wiki/Tab-Sync)** : Check layer name consistency and batch rename operations
-* **[Guides](https://github.com/EyeOdin/project_pages/wiki/Tab-Information)** : Guide lists and mirror operations alongside view options
-* **[Mirror](https://github.com/EyeOdin/project_pages/wiki/Tab-Export)** : Fix symmetrical inconsistencies.
+* **[Pages](https://github.com/EyeOdin/project_pages/wiki/Tab-Pages)** : Template options for Documents and Guides
+* **[Layers](https://github.com/EyeOdin/project_pages/wiki/Tab-Layers)** : Check layer name consistency and batch rename operations
+* **[Guides](https://github.com/EyeOdin/project_pages/wiki/Tab-Guides)** : Guide lists and mirror operations alongside view options
+* **[Mirror](https://github.com/EyeOdin/project_pages/wiki/Tab-Mirror)** : Fix symmetrical inconsistencies.
 
 <br/>
 
