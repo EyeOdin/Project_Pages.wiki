@@ -8,10 +8,8 @@ Check active document guide options and lists.
 # Guides
 * **Horizontal Mirror** : Activate mirror behavior on the horizontal list
 * **Vertical Mirror** : Activate mirror behavior on the vertical list
-
 * **Horizontal List** : List all horizontal guides and double clicking allows editing value
 * **Vertical List** : List all vertical guides and double clicking allows editing value
-
 * **Rulers** : Rulers visibility
 * **Snap** : Guide snapping
 * **Visible** : Guide visibility
