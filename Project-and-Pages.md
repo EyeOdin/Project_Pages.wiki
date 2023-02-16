@@ -24,7 +24,7 @@ Projects are zip files that are containers for pages. These allow easy access to
 Pages are the individual working files and should be in theory all KRA files and they may contain illustration or animation. Each Page comes included with a text Note that can hold creative notes, descriptions or even dialog.
 
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_003.png?raw=true)
-?[](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_004.png?raw=true)
+![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_004.png?raw=true)
 
 > Requires an active project
 > * **New** : Create a new page using the template options (animation range set to 1)
@@ -32,6 +32,10 @@ Pages are the individual working files and should be in theory all KRA files and
 > > Requires pages to not be in open state with Krita
 > > * **Rename** : Batch rename of all pages
 > > * **Export** : Batch export of all pages (files with animation range will have all frames exported)
+
+> Context Menu (right click on page)
+> * **Thumbnail** : Create a thumbnail from the active page. Thumbnail is the image used as the face of the zip file in Imagine Board
+> * **Delete** : Moves the page into a "TRASH" folder inside the project so content can be recovered
 
 <br/>
 
