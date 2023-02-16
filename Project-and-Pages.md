@@ -15,7 +15,7 @@ Projects are zip files that are containers for pages. These allow easy access to
 > Requires an active project
 > * **Location** : Open active project location in the operating system
 > * **Save** : Manual save of the active project into the `*.project_pages.zip` file
-> * **Close** : Closes the active project
+> * **Close** : Closes the active project and will ask if you want to delete the temporary folder
 
 <br/>
 
