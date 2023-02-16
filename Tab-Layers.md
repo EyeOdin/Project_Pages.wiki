@@ -1,15 +1,18 @@
 # Settings
-Check active document for layer name repetition and if there is none, layers will be renamed according to the active options.
+Checks if active document for layer name repetition and if there is none, layers will be renamed according to the active options.
 
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_003.png?raw=true)
 
 <br/>
 
 # Rename Options
-* **Base Name** : String name used with added version number
-* **Dimension** : Default document size, and includes various templates ( Texture, Paper, Screen ) and orientation
-* **Color Space** : Default color space used ( GRAYA, RGBA, CMYKA, YCbCrA, XYZA, LABA )
-* **Bit Depth** : Default bit depth default used ( U8, U16, F16, F32 )
-* **DPI** : Default dpi used
+* **Spaces** : Replaces all spaces with another string
+* **Replace** : Replaces a given string with another string to folders and/or layers
+* **Prefix** : Adds a prefix to folders and/or layers
+* **Suffix** : Adds a suffix to folders and/or layers
+* **Layer List** : Script run results :
+  - if there are repeated layer names returns a list of layers (x2 click on a layer selects layer)
+  - returns "success" if script ends without issues
+* **Rename Layers** : Run the script
 
 <br/>
