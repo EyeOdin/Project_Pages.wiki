@@ -32,10 +32,10 @@ Pages are the individual working files and should be in theory all KRA files and
 > > Requires pages to not be in open state with Krita
 > > * **Rename** : Batch rename of all pages
 > > * **Export** : Batch export of all pages (files with animation range will have all frames exported)
-
-> Context Menu (right click on page)
-> * **Thumbnail** : Create a thumbnail from the active page. Thumbnail is the image used as the face of the zip file in Imagine Board
-> * **Delete** : Moves the page into a "TRASH" folder inside the project so content can be recovered
+>
+> > Context Menu (right click on page)
+> > * **Thumbnail** : Create a thumbnail from the active page and thumbnail is the image used as the face of the zip file in Imagine Board
+> > * **Delete** : Moves the page into a "TRASH" folder inside the project so content can be recovered
 
 <br/>
 
