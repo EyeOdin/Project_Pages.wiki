@@ -29,7 +29,7 @@ Pages are the individual working files and should be in theory all KRA files and
 > Requires an active project
 > * **New** : Create a new page using the template options (animation range set to 1)
 > * **Import** : Search and select a single or multiple files to import into a project file (corrects animation range if file has no animation)
-> > Requires pages to not be in open state with Krita
+> > Requires all pages closed
 > > * **Rename** : Batch rename of all pages
 > > * **Export** : Batch export of all pages (files with animation range will have all frames exported)
 >
