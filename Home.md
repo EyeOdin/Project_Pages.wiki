@@ -3,7 +3,7 @@ Project Pages creates a project file that compiles various work image files into
 # Default State
 On the boot the plugin will not display anything because it is not connected to anything so it will look empty.
 
-![](https://user-images.githubusercontent.com/59078314/216778402-8dbb5b00-77bd-4194-a615-3c06b7b953b7.png)
+![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_boot.png?raw=true)
 
 <br/>
 
