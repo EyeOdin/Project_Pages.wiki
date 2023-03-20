@@ -7,21 +7,18 @@ Projects are zip files that are containers for pages. These allow easy access to
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_001.png?raw=true)
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_002.png?raw=true)
 
-> Requires project none
+> Context Project
+> * **Open** : Open recent project from list
+> * **Clear** : Clear recent project from list
+
+> Requires active project none
 > * **New** : Select a directory and a project name to create a new project file
 > * **File** : Search and open a project file
 
-> Requires recent opened project
-> * **Open** : Open recent project from list
-> * **Clear** : Clear recent project from list
 > Requires an active project
 > * **Save** : Manual save of the active project into the `*.project_pages.zip` file
 > * **Close** : Closes the active project and will ask if you want to delete the temporary folder
 > * **Location** : Open active project location in the operating system
-
-
-
-
 
 <br/>
 
@@ -35,11 +32,12 @@ Pages are the individual working files and should be in theory all KRA files and
 > Requires an active project
 > * **New** : Create a new page using the template options (animation range set to 1)
 > * **Import** : Search and select a single or multiple files to import into a project file (corrects animation range if file has no animation)
+>
 > > Requires all pages closed
 > > * **Rename** : Batch rename of all pages
 > > * **Export** : Batch export of all pages (files with animation range will have all frames exported)
 >
-> > Context Menu (right click on page)
+> > Context Page
 > > * **Thumbnail** : Create a thumbnail from the active page and thumbnail is the image used as the face of the zip file in Imagine Board
 > > * **Delete** : Moves the page into a "TRASH" folder inside the project so content can be recovered
 
