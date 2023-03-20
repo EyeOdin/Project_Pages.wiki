@@ -11,10 +11,10 @@ On the boot the plugin will not display anything because it is not connected to 
 * **Project List** : List of recently opened projects
 * **Page List** : List of active project pages
 * **Note** : Corresponding text Note to the selected Page, this note is unrelated to XML data so independent of file formats
-* **[Project](https://github.com/EyeOdin/project_pages/wiki/Modes)** : Toggle between Project and Page list mode
-* **Project Display** : Says what is the currently active project file
-* **Mirror Fix** :
-* **Index Number** : Select the page index
+* **[Mode](https://github.com/EyeOdin/project_pages/wiki/Modes)** : Toggle between Project and Page list mode
+* **Active Project** : Currently active project file
+* **Mirror Fix** : Press LMB and while holding drag to a side (Up, Down, Left, Right) to select a source and a prompt will appear to apply the fix
+* **Page Index** : Select the page index
 * **Settings** : Open Settings
 
 
