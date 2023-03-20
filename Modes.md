@@ -7,15 +7,21 @@ Projects are zip files that are containers for pages. These allow easy access to
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_001.png?raw=true)
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_002.png?raw=true)
 
-> Requires project closed state
+> Requires project none
 > * **New** : Select a directory and a project name to create a new project file
-> * **Open** : Search and open a project file
-> * **Recent** : Re-opens a previously active project file (list limit of 10 files)
+> * **File** : Search and open a project file
 
+> Requires recent opened project
+> * **Open** : Open recent project from list
+> * **Clear** : Clear recent project from list
 > Requires an active project
-> * **Location** : Open active project location in the operating system
 > * **Save** : Manual save of the active project into the `*.project_pages.zip` file
 > * **Close** : Closes the active project and will ask if you want to delete the temporary folder
+> * **Location** : Open active project location in the operating system
+
+
+
+
 
 <br/>
 
