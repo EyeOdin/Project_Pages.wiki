@@ -23,7 +23,7 @@ On boot the plugin will not display anything because it is not connected so it w
 <br/>
 
 # Settings Tabs
-Various options that affect Project Pages itself or the active document.
+Various options that affect Project Pages.
 
 * **[Pages](https://github.com/EyeOdin/project_pages/wiki/Tab-Pages)** : Template options for Documents and Guides
 * **[Layers](https://github.com/EyeOdin/project_pages/wiki/Tab-Layers)** : Check layer name consistency and batch rename operations
