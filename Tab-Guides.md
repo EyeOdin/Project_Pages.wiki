@@ -1,5 +1,5 @@
 # Settings
-Check active document guide options and lists.
+Active document guides list and options.
 
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_004.png?raw=true)
 
@@ -8,8 +8,8 @@ Check active document guide options and lists.
 # Guides
 * **Horizontal Mirror** : Activate mirror behavior on the horizontal list
 * **Vertical Mirror** : Activate mirror behavior on the vertical list
-* **Horizontal List** : List all horizontal guides and double clicking allows editing value
-* **Vertical List** : List all vertical guides and double clicking allows editing value
+* **Horizontal List** : List all horizontal guides ( double click to edit )
+* **Vertical List** : List all vertical guides ( double click to edit )
 * **Rulers** : Rulers visibility
 * **Snap** : Guide snapping
 * **Visible** : Guide visibility
