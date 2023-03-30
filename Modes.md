@@ -35,10 +35,10 @@ Pages are the individual working files and should be in theory all KRA files and
 >
 > > Requires all pages closed
 > > * **Rename** : Batch rename of all pages
-> > * **Export** : Batch export of all pages ( files with animation range will have all frames exported )
+> > * **Export** : Batch export of all pages ( corrects animation range )
 >
 > > Context Page
-> > * **Thumbnail** : Creates a thumbnail for the project ( can be seen in Imagine Board )
+> > * **Thumbnail** : Creates a thumbnail for the project and can be seen in Imagine Board
 > > * **Delete** : Deletes page ( can be found in the hidden "Trash" folder )
 
 <br/>
