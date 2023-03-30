@@ -1,7 +1,7 @@
 Project Pages creates a project file that compiles various work image files into a single `*.project_pages.zip` file. This helps promote a workflow with good storage management with compressed sizes. Due it's simplicity users can easily interact with the file outside Krita and Project Pages.
 
 # Default State
-On the boot the plugin will not display anything because it is not connected to anything so it will look empty.
+On boot the plugin will not display anything because it is not connected so it will look empty.
 
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_boot_project.png?raw=true)
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_boot_page.png?raw=true)
