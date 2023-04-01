@@ -7,11 +7,11 @@ Projects are zip files that are containers for pages. These allow easy access to
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_001.png?raw=true)
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_002.png?raw=true)
 
-> Context Project
+> Requires closed project and context project
 > * **Open** : Open recent project from list
 > * **Clear** : Clear recent project from list
 
-> Requires closed projects
+> Requires closed project
 > * **New** : Create new project by selecting a directory and code name
 > * **File** : Search and open a project file
 
