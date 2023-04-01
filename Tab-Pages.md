@@ -1,7 +1,7 @@
 # Settings
 Page template options. These options will be save to the control file.
 
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_002.png?raw=true)
+![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_003.png?raw=true)
 
 <br/>
 
