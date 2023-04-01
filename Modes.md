@@ -31,7 +31,7 @@ Pages are the individual working files and should be in theory all KRA files and
 
 > Requires an active project
 > * **New** : Create a new page using the template options ( animation range will be set to 1 )
-> * **Import** : Select a single or multiple files to import into a project file ( corrects animation range if file has no animation )
+> * **Import** : Select a single or multiple files to import into the project ( corrects animation range )
 >
 > > Requires all pages closed
 > > * **Rename** : Batch rename of all pages
