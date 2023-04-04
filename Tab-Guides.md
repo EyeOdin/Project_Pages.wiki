@@ -8,8 +8,8 @@ Active document guides list and options.
 # Guides
 * **Horizontal Mirror** : Activate mirror behavior on the horizontal list
 * **Vertical Mirror** : Activate mirror behavior on the vertical list
-* **Horizontal List** : List all horizontal guides ( double click to edit )
-* **Vertical List** : List all vertical guides ( double click to edit )
+* **Horizontal List** : List all horizontal guides ( LMBx2 to edit )
+* **Vertical List** : List all vertical guides ( LMBx2 to edit )
 * **Rulers** : Rulers visibility
 * **Snap** : Guide snapping
 * **Visible** : Guide visibility
