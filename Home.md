@@ -13,7 +13,7 @@ On boot the plugin will not display anything because it is not connected so it w
 * **Page List** : List of pages of the active project
 * **Note** : Corresponding text Note for the page ( note is file formats independent )
 * **[Mode](https://github.com/EyeOdin/project_pages/wiki/Modes)** : Toggle between Project and Page mode
-* **Mirror Fix** : Mirror layer by LMB click and drag to a side to select a source ( Up, Down, Left, Right ) ( Considers Selection )
+* **Mirror Fix** : Mirror layer by LMB click and drag to a side to select a source ( Up, Down, Left, Right ) then release to apply the operation ( Considers Selection )
 * **Active Project** : Currently active project filename
 * **Page Index** : Number position for page index
 * **Settings** : Open Settings
