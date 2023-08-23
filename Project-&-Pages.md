@@ -29,7 +29,6 @@ Projects are zip files that are containers for pages. These allow easy access to
 Pages are the individual working files and should be in theory all KRA files and they may contain illustration or animation. Each Page comes included with a text Note that can hold creative notes, descriptions or even dialog.
 
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_003.png?raw=true)
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_004.png?raw=true)
 
 > Requires an active project and item from list
 > * **Open** : Open the selected page
