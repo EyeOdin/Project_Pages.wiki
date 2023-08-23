@@ -1,3 +1,5 @@
+# Introduction
+
 Project and Pages can be easily understood with a comic book analogy. Pages are the comic book component with the same name, while Project is the comic book itself that contains all the pages.
 
 # Project
@@ -52,8 +54,7 @@ Pages are the individual working files and should be in theory all KRA files and
 
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_004.png?raw=true)
 
-All project folders are accessible through the link
-Possible to create and save resource files into the folder structure and access them the same way
+All project folders are accessible through the link and it is possible to create and save resource files into the folder structure and access them the same way
 
 <br/>
 
