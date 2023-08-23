@@ -1,7 +1,7 @@
 # Settings
 Information displays the active document XML data.
 
-![](https://github.com/EyeOdin/imagine_board/blob/main/imagine_board/PREVIEWS/imagine_board_006.png?raw=true)
+![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_004.png?raw=true)
 
 # XML Entries
 
