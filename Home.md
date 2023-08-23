@@ -8,8 +8,8 @@ On boot the plugin will not display anything because it is not connected to any 
 <br/>
 
 # User Interface
-* **Project List** : List of recent projects
-* **Page List** : List of pages of the active project
+* **[Project List](https://github.com/EyeOdin/project_pages/wiki/Project-&-Pages)** : List of recent projects
+* **[Page List](https://github.com/EyeOdin/project_pages/wiki/Project-&-Pages)** : List of pages of the active project
 * **Note** : Corresponding text Note for the page ( note is file formats independent )
 * **Link** : Access project folders
 * **Mirror Fix** : Mirror layer by LMB click and drag to any side to select a source ( Up, Down, Left, Right ) then release to apply ( considers selections also )
