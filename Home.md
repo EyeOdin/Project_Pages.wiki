@@ -1,10 +1,9 @@
 Project Pages creates a project that compiles various image formats into a single `*.project_pages.zip` file. This helps promote a workflow with good storage management and compressed sizes. Due it's simplicity users can easily interact with the file outside Krita and Project Pages.
 
 # Default State
-On boot the plugin will not display anything because it is not connected so it will look empty.
+On boot the plugin will not display anything because it is not connected to any project so it will look empty.
 
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_boot_project.png?raw=true)
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_boot_page.png?raw=true)
+![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_boot.png?raw=true)
 
 <br/>
 
@@ -12,8 +11,8 @@ On boot the plugin will not display anything because it is not connected so it w
 * **Project List** : List of recent projects
 * **Page List** : List of pages of the active project
 * **Note** : Corresponding text Note for the page ( note is file formats independent )
-* **[Mode](https://github.com/EyeOdin/project_pages/wiki/Modes)** : Toggle between Project and Page mode
-* **Mirror Fix** : Mirror layer by LMB click and drag to a side to select a source ( Up, Down, Left, Right ) then release to apply the operation ( Considers Selection )
+* **Link** : Access project folders
+* **Mirror Fix** : Mirror layer by LMB click and drag to any side to select a source ( Up, Down, Left, Right ) then release to apply ( considers selections also )
 * **Active Project** : Currently active project filename
 * **Page Index** : Number position for page index
 * **Settings** : Open Settings
