@@ -23,6 +23,7 @@ On boot the plugin will not display anything because it is not connected to any 
 Various options that affect Project Pages.
 
 * **[Pages](https://github.com/EyeOdin/project_pages/wiki/Tab-Pages)** : Template options for Page creation
+* **[Information](https://github.com/EyeOdin/project_pages/wiki/Tab-Information)** : Active document XML information
 * **[Layers](https://github.com/EyeOdin/project_pages/wiki/Tab-Layers)** : Check layers name consistency and rename
 * **[Guides](https://github.com/EyeOdin/project_pages/wiki/Tab-Guides)** : Guide lists and options
 
