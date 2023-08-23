@@ -1,7 +1,7 @@
 # Settings
 Rename the layers of the active document. Checks for repetition of namespaces and if there is none, rename script will run.
 
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_004.png?raw=true)
+![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_005.png?raw=true)
 
 <br/>
 
