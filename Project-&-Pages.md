@@ -11,14 +11,16 @@ Projects are zip files that are containers for pages. These allow easy access to
 > * **Open** : Open recent project from list
 > * **Clear** : Clear recent project from list
 
+* **Location** : Opens the project location
+
 > Requires closed project
 > * **New** : Create new project by selecting a directory and code name
-> * **File** : Search and open a project file
+> * **Import** : Import a project file
+> * **Search** : Search folder and all sub directories for project files to import
 
 > Requires active project
 > * **Save** : Manual save of the active project into the `*.project_pages.zip` file
 > * **Close** : Closes the active project and will ask if you want to delete the temporary work folder
-> * **Location** : Open active project location in the operating system
 
 <br/>
 
@@ -29,9 +31,13 @@ Pages are the individual working files and should be in theory all KRA files and
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_003.png?raw=true)
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_004.png?raw=true)
 
+> Requires an active project and item from list
+> * **Open** : Open the selected page
+>
 > Requires an active project
 > * **New** : Create a new page using the template options ( animation range will be set to 1 )
 > * **Import** : Select a single or multiple files to import into the project ( corrects animation range )
+> * **Search** : Search folder and all sub directories for valid image files to import
 >
 > > Requires all pages closed
 > > * **Rename** : Batch rename of all pages
