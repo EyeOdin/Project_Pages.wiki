@@ -1,7 +1,7 @@
 # Settings
 Active document guides list and options.
 
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_005.png?raw=true)
+![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_006.png?raw=true)
 
 <br/>
 
