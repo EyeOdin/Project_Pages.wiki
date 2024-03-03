@@ -7,10 +7,9 @@ Rename the layers of the active document. It will check for repeated layer names
 # Rename Options
 
 * **Spaces** : Replaces all spaces with a string
-* **Replace** : Replaces a string with another string ( Folders, Layers )
-* **Prefix** : Adds a prefix ( Folders, Layers )
-* **Suffix** : Adds a suffix ( Folders, Layers )
-* **Layer List** : Script run results :
-  - Check for repeated layer namespaces and returns the list of offenders ( double click to select layer )
-  - Returns "Success" if script runs to completion
+* **Replace** (F/L) : Replaces a string with another string
+* **Prefix** (F/L) : Adds a prefix
+* **Suffix** (F/L) : Adds a suffix
+* **Terminal** : Rename layer script output
+    * **LMBx2** : When displaying repeated layers, double clicking will reveal them on the layer stack
 * **Rename Layers** : Run the layer rename script
