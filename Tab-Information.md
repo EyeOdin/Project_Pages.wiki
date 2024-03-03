@@ -39,5 +39,3 @@ Information displays the active document XML data.
 * **Position** : Position
 * **Company** : Company
 * **Contact** : Contact information ( homepage, e-mail, post address, telephone, fax )
-
-<br/>
