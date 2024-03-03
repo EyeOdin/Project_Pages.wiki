@@ -1,15 +1,16 @@
-# Settings
+# Information
+
 Information displays the active document XML data.
 
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_004.png?raw=true)
+![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_s002.png)
 
-# XML Entries
+# Document
 
-Document
-* **Path** : Document file name
-* **Krita** : Document saved in the given krita version ( null means unknown )
+* **Name** : File name
+* **Krita** : Krita version used to save file ( null means unknown )
 
-Header
+# Header
+
 * **Title** : File basename
 * **Description** : Descriptive text
 * **Keyword** : Relevant keywords
@@ -18,15 +19,19 @@ Header
 * **Language** : Relevant language
 * **Abstract** : Empty field
 
-Time
+# Time
+
 * **Date** : Current date
 * **Creation** : Creation date >> Time since creation ( YY.MM.DD.hh.mm.ss )
-* **Edit-Cycles** : Edit Cycles >> Editing cycles ( YY.MM.DD.hh.mm.ss )
-* **Edit-Time** : Edit Time >> Editing time ( YY.MM.DD.hh.mm.ss )
-* **Cost** : Considering Edit-Time makes dynamic calculation for Rate and Total cost
+* **Edit-Cycles** : Edit cycles >> Time spent editing ( YY.MM.DD.hh.mm.ss )
+* **Edit-Time** : Edit time >> Time spent editing ( YY.MM.DD.hh.mm.ss )
+* **Cost** : Considering Edit-Time makes dynamic calculation for Rate and Total Cost
+    * **Rate** : Considering Rate will calculate the Total Cost
+    * **Total Cost** : Considering the Total cost will calculate the Rate
 
-Author
-* **Creator** : Active author
+# Author
+
+* **Creator** : Creator author
 * **Nick-Name** : Alias
 * **Full-Name** : Name and Surname
 * **Initials** : Full-Name initials
