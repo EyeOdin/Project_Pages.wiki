@@ -1,63 +1,54 @@
-Project and Pages can be easily understood with a comic book analogy. Pages are the comic book component with the same name, while Project is the comic book itself that contains all the pages.
-
 # Project
 
-Projects are zip files that are containers for pages. These allow easy access to multiple files that are related to each other in some fashion.
+Project is the zip container for image files allowing good storage and file management. This allows easy access to multiples files referenced as Pages that are compiled within the project.
 
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_001.png?raw=true)
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_002.png?raw=true)
+![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_m001.png)
 
-> Requires closed project and context project
-> * **Open** : Open recent project from list
-> * **Clear** : Clear recent project from list
+![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_m002.png)
 
-* **Location** : Opens the project location
+![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_m003.png)
 
-> Requires closed project
-> * **New** : Create new project by selecting a directory and code name
-> * **Import** : Import a project file
-> * **Search** : Search folder and all sub directories for project files to import
-
-> Requires active project
-> * **Save** : Manual save of the active project into the `*.project_pages.zip` file
-> * **Close** : Closes the active project and will ask if you want to delete the temporary work folder
+* **Open** : Open Project file
+* **Save** : Save active Project
+* **Location** : Show Project file within the operating system
+* **New** : Create a new Project
+* **Import** : Import Project file into the list
+* **Search** : Search recursively a folder for Project files
+* **Clear** : Clear Project file from the list
+* **Close** : Close active Project
 
 <br/>
 
-# Pages
+# Page
 
-Pages are the individual working files and should be in theory all KRA files and they may contain illustration or animation. Each Page comes included with a text Note that can hold creative notes, descriptions or even dialog.
+Pages are the individual image files contained within a Project. The files can be of various formats with preference for `*.KRA` files and they may contain **Illustrations** or **Animations**. Each Page comes included with a corresponding Text note that may contain creative notes, descriptions or even dialog.
 
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_003.png?raw=true)
+![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_m004.png)
 
-> Requires an active project and item from list
-> * **Open** : Open the selected page
->
-> Requires an active project
-> * **New** : Create a new page using the template options ( animation range will be set to 1 )
-> * **Import** : Select a single or multiple files to import into the project ( corrects animation range )
-> * **Search** : Search folder and all sub directories for valid image files to import
->
-> > Requires all pages closed
-> > * **Rename** : Batch rename of all pages
-> > * **Export** : Batch export of all pages ( corrects animation range )
->
-> > Context Page
-> > * **Thumbnail** : Creates a thumbnail for the project and can be seen in Imagine Board
-> > * **Delete** : Deletes page ( can be found in the hidden "Trash" folder )
+![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_m005.png)
+
+* **Open** : Open the Page
+* **New** : Create a new Page using the template options
+* **Import** : Import image files into an active project ( corrects animation range )
+* **Search** : Search recursively a folder for image files
+* **Batch** : Execute a batch operation on all Pages ( requires all Pages to be closed )
+     * **Rename** : Renames files in batch
+     * **Export** : Export files in batch
+* **Thumbnail** : Page image is set as the Project thumbnail
+* **Trash** : Page is sent to the Project trash folder. The hidden trash folder is accessible though the **Link** button
 
 <br/>
 
 # Link
 
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_menu_004.png?raw=true)
+Direct Link to the active Project folder. New folders and resource files can be added to the original structure and accessed.
 
-All project folders are accessible through the link and it is possible to create and save resource files into the folder structure and access them the same way
+![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_m006.png)
 
 <br/>
 
-# Operating System Files
+# Files on the Operating System
 
-When opening a `*.project_pages.zip` file the plugin will unpack and create a temporary work environment folder with the same name as the zip. This means the plugin requires the namespace to be free in the directory. My recommendation would be to store project pages zip files into their own folders. If there is a namespace conflict an error message will be emitted and file causing conflict will be located for the user. When closing the active project or closing Krita itself this temporary folder will be deleted.
+When opening a `*.project_pages.zip` file the plugin will unpack the file into a temporary project folder, with the same name as the zip file. When a error occurs the plugin will show the file causing the namespace conflict and the user needs to decide how to solve it as to prevent loss of data. My recommendation is to have a folder with projects inside isolated from other resources.
 
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_file_001.png?raw=true)
