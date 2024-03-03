@@ -13,7 +13,7 @@ After installation the docker will present itself empty. Create or connect proje
 
 * **[Project List](https://github.com/EyeOdin/project_pages/wiki/Project-&-Pages)** : List of recent projects
 * **[Page List](https://github.com/EyeOdin/project_pages/wiki/Project-&-Pages)** : List of pages within the project
-* **Note** : Text note for the page, this is file format independent
+* **Page Text** : Text note for the page, this is file format independent
 * **Progress** : Progress of a given operation
 * **Link** : Access to active project folders
 * **Mirror Fix** : Correct asymmetries by LMB hold and drag ( Up, Left, Right, Down ) this takes into account selections
