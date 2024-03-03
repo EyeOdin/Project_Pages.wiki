@@ -27,13 +27,13 @@ Pages are the individual image files contained within a Project. The files can b
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_m005.png)
 
-* **Open** : Open the Page
-* **New** : Create a new Page using the template options
+* **Open** : Open a Page
+* **New** : Create a Page using the template options
 * **Import** : Import image files into an active project ( corrects animation range )
 * **Search** : Search recursively a folder for image files
 * **Batch** : Execute a batch operation on all Pages ( requires all Pages to be closed )
      * **Rename** : Renames files in batch
-     * **Export** : Export files in batch
+     * **Export** : Export files in batch ( exports active animation frames from KRA files )
 * **Thumbnail** : Page image is set as the Project thumbnail
 * **Trash** : Page is sent to the Project trash folder. The hidden trash folder is accessible though the **Link** button
 
@@ -49,6 +49,6 @@ Direct Link to the active Project folder. New folders and resource files can be 
 
 # Files on the Operating System
 
-When opening a `*.project_pages.zip` file the plugin will unpack the file into a temporary project folder, with the same name as the zip file. When a error occurs the plugin will show the file causing the namespace conflict and the user needs to decide how to solve it as to prevent loss of data. My recommendation is to have a folder with projects inside isolated from other resources.
+When opening a `*.project_pages.zip` file the plugin will unpack the file into a temporary project folder, with the same name as the zip file. When a error occurs the plugin will show the file causing the namespace conflict and the user needs to decide how to solve it as to prevent data loss. My recommendation is to have a folder with projects inside isolated from other resources.
 
 ![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_file_001.png?raw=true)
