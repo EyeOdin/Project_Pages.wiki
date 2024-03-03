@@ -27,5 +27,3 @@ Template options used for Page creation. Template options are save inside the Pr
 * **Vertical Set** : Vertical guides used
 * **Horizontal Import** : Import active document horizontal guides
 * **Vertical Import** : Import active document vertical guides
-
-<br/>
