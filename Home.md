@@ -9,7 +9,7 @@ Projects are created using a zip container ending with `*.project_pages.zip` and
 
 After installation the docker will present itself empty. Create or connect projects to manage.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_boot.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_interface.png)
 
 * **[Project List](https://github.com/EyeOdin/project_pages/wiki/Project-&-Pages)** : List of recent projects
 * **[Page List](https://github.com/EyeOdin/project_pages/wiki/Project-&-Pages)** : List of pages within the project
