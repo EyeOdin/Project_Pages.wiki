@@ -1,4 +1,4 @@
-# Guides
+# Tab Guides
 
 Active document guides list and options.
 
@@ -9,9 +9,9 @@ Active document guides list and options.
 * **Horizontal Mirror** : Toggle mirror behavior on the horizontal list
 * **Vertical Mirror** : Toggle mirror behavior on the vertical list
 * **Horizontal List** : List all horizontal guides
-    * **LMBx2** : Edit value
+    * **LMBx2** : Edit guide position
 * **Vertical List** : List all vertical guides
-    * **LMBx2** : Edit value
+    * **LMBx2** : Edit guide position
 * **Rulers** : Toggle rulers visibility
 * **Snap** : Toggle snapping
 * **Visible** : Toggle guides visibility
