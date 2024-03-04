@@ -51,4 +51,4 @@ Direct Link to the active Project folder. New folders and resource files can be 
 
 When opening a `*.project_pages.zip` file the plugin will unpack the file into a temporary project folder, with the same name as the zip file. When a error occurs the plugin will show the file causing the namespace conflict and the user needs to decide how to solve it as to prevent data loss. My recommendation is to have a folder with projects inside isolated from other resources.
 
-![](https://github.com/EyeOdin/project_pages/blob/main/project_pages/PREVIEWS/project_pages_file_001.png?raw=true)
+![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_files.png)
