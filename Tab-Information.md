@@ -1,4 +1,4 @@
-# Information
+# Tab Information
 
 Information displays the active document metadata.
 
