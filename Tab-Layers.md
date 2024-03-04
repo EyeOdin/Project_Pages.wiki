@@ -1,6 +1,6 @@
-# Layers
+# Tab Layers
 
-Rename the layers of the active document. It will check for repeated layer names and if there is no repetition it will rename the layers with the string.
+Rename the layers of the active document. It will check for repeated layer names and if there is no repetition it will rename the layers accordingly.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/project_pages/master/project_pages/PREVIEWS/pp_s004.png)
 
