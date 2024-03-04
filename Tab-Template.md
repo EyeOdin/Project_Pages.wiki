@@ -1,4 +1,4 @@
-# Template
+# Tab Template
 
 Template options used for Page creation. Template options are save inside the Project control file.
 
