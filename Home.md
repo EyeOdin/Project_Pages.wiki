@@ -29,11 +29,13 @@ After installation the docker will present itself empty. Create or connect proje
 
 Various options that affect Project Pages.
 
-* **[Template](https://github.com/EyeOdin/project_pages/wiki/Tab-Template)** : Template options for Page creation
-* **[Information](https://github.com/EyeOdin/project_pages/wiki/Tab-Information)** : Active document XML information
-* **[Guides](https://github.com/EyeOdin/project_pages/wiki/Tab-Guides)** : Guide lists and options
-* **[Layers](https://github.com/EyeOdin/project_pages/wiki/Tab-Layers)** : Check layers name consistency and rename
-* **[System](https://github.com/EyeOdin/project_pages/wiki/Tab-System)** : System options
+* **[Tab Template](https://github.com/EyeOdin/project_pages/wiki/Tab-Template)** : Template options for Page creation
+* **[Tab Information](https://github.com/EyeOdin/project_pages/wiki/Tab-Information)** : Active document XML information
+* **[Tab Guides](https://github.com/EyeOdin/project_pages/wiki/Tab-Guides)** : Guide lists and options
+* **[Tab Layers](https://github.com/EyeOdin/project_pages/wiki/Tab-Layers)** : Check layers name consistency and rename
+* **[Tab System](https://github.com/EyeOdin/project_pages/wiki/Tab-System)** : System options
+* **Manual** : Link to the manual
+* **License** : Link to the license
 
 <br/>
 
