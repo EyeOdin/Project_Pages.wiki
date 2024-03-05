@@ -13,6 +13,6 @@ Active document guides list and options.
 * **Vertical List** : List all vertical guides
     * **LMBx2** : Edit guide position
 * **Rulers** : Toggle rulers visibility
-* **Snap** : Toggle snapping
+* **Snap** : Toggle guides snapping
 * **Visible** : Toggle guides visibility
-* **Lock** : Toggle lock
+* **Lock** : Toggle guides lock
