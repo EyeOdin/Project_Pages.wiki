@@ -17,8 +17,6 @@ After installation the docker will present itself empty. Create or connect proje
 * **Progress** : Progress of a given operation
 * **Link** : Access to active project folders
 * **Quick Exporter** : Export the pixels inside a selection to a given dimension in [Tab System](https://github.com/EyeOdin/project_pages/wiki/Tab-System)
-
-canvas and resize it to the given with or height in the settings
 * **Active Project** : Active project filename
 * **Page Index** : Page index of the active project
 * **Settings** : Opens the settings dialog
