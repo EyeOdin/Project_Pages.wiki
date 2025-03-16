@@ -9,3 +9,7 @@ Displays system options
 * **Welcome** : Displays dockers on Krita start-up
     * **Project Pages** : Displays Project Pages docker
     * **All Dockers** : Displays all dockers
+
+* **Export** : Quick export the canvas selected pixels to a set dimension
+    * **Width** : Restrict to Width value
+    * **Height** : Restrict to Height value
