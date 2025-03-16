@@ -16,9 +16,7 @@ After installation the docker will present itself empty. Create or connect proje
 * **Page Text** : Text note for the page, this is file format independent
 * **Progress** : Progress of a given operation
 * **Link** : Access to active project folders
-* **Mirror Fix** : Correct asymmetries by LMB hold and drag ( Up, Left, Right, Down ) this takes into account selections
-    * **Up / Down** : Source is Up/Down with no selection and flips vertically
-    * **Left / Right** : Source is Left/Right with no selection and flips horizontally
+* **Quick Exporter** : Export the selection on canvas and resize it to the given with or height in the settings
 * **Active Project** : Active project filename
 * **Page Index** : Page index of the active project
 * **Settings** : Opens the settings dialog
@@ -40,6 +38,7 @@ Various options that affect Project Pages.
 <br/>
 
 # Supported File Formats
+
 * kra ( recommend )
 * krz
 * ora
