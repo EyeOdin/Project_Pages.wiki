@@ -10,6 +10,6 @@ Displays system options
     * **Project Pages** : Displays Project Pages docker
     * **All Dockers** : Displays all dockers
 
-* **Export** : Quick export the canvas selected pixels to a set dimension
+* **Export** : Quick export the canvas selected pixels to a set Dimension
     * **Width** : Restrict to Width value
     * **Height** : Restrict to Height value
